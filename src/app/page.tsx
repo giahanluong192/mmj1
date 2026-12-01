@@ -137,7 +137,6 @@ export default function Home() {
         {/* CỤM ẢNH 1 (NỘI ĐỊA — 3 ẢNH): ATVNCG 2026, Tổ Quốc Trong Tim, V Concert */}
         <div className="wide-viz-column">
           <PhotoClusterGrid
-            kicker="CỤM ẢNH TƯ LIỆU 01 • THỊ TRƯỜNG NỘI ĐỊA"
             title="Sức bật từ những đại nhạc hội nội địa quy mô hàng chục nghìn khán giả"
             indices={[0, 1, 2]}
             onOpenModal={setActivePhotoIndex}
@@ -153,7 +152,6 @@ export default function Home() {
         {/* CỤM ẢNH 2 (QUỐC TẾ — 3 ẢNH): 8Wonder J Balvin & Tlinh, G-Dragon, BIGBANG Mỹ Đình */}
         <div className="wide-viz-column">
           <PhotoClusterGrid
-            kicker="CỤM ẢNH TƯ LIỆU 02 • SỰ KIỆN QUỐC TẾ 2025–2026"
             title="Những điểm sáng quốc tế nổi bật nhưng vẫn mang tính đơn lẻ tại Việt Nam"
             indices={[3, 4, 5]}
             onOpenModal={setActivePhotoIndex}

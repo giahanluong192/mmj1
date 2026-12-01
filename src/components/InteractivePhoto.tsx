@@ -75,12 +75,10 @@ export const ARTICLE_PHOTOS: ArticlePhotoItem[] = [
 ];
 
 export function PhotoClusterGrid({
-  kicker,
   title,
   indices,
   onOpenModal,
 }: {
-  kicker: string;
   title: string;
   indices: number[];
   onOpenModal: (index: number) => void;
@@ -88,7 +86,6 @@ export function PhotoClusterGrid({
   return (
     <section className="photo-cluster-section" aria-label={title}>
       <div className="photo-cluster-header">
-        <span className="pos-badge">{kicker}</span>
         <h3 className="photo-cluster-title">{title}</h3>
       </div>
 

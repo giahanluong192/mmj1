@@ -235,9 +235,6 @@ export function InteractiveReaderPoll() {
 
   return (
     <section className="viz-card poll-box-card" id="vi-tri-13" aria-label="Thăm dò ý kiến độc giả">
-      <span className="pos-badge">
-        GÓC TƯƠNG TÁC ĐỘC GIẢ
-      </span>
       <h3 className="poll-question-heading">{READER_POLL_CONFIG.question}</h3>
       <p className="viz-subtitle">
         Hãy chọn một hoặc nhiều phương án theo góc nhìn của bạn để xem tương quan bình chọn từ cộng đồng độc giả yêu nhạc&nbsp;sống

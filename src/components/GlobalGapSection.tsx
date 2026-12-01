@@ -140,7 +140,6 @@ export function SeaRegionalComparisonCards() {
     <figure className="viz-card" id="vi-tri-10">
       <div className="viz-header">
         <div>
-          <span className="pos-badge">CUỘC ĐUA ĐÔNG NAM Á • CƠ CHẾ &amp; NGÂN SÁCH</span>
           <h3 className="viz-title">
             Các quốc gia Đông&nbsp;Nam&nbsp;Á đang đầu tư gì để giành quyền đăng cai World&nbsp;Tour?
           </h3>
@@ -208,7 +207,6 @@ export function SeaArpuHorizontalChart() {
     <figure className="viz-card sea-arpu-chart-card" id="bieu-do-arpu">
       <div className="viz-header">
         <div>
-          <span className="pos-badge">STATISTA MARKET INSIGHTS • DỰ BÁO NĂM 2030</span>
           <h3 className="viz-title">
             Khoảng cách doanh thu nhạc số bình quân trên mỗi người dùng (ARPU) tại Đông&nbsp;Nam&nbsp;Á
           </h3>
