@@ -278,10 +278,10 @@ export function MotionGraphic90sPlayer() {
         controls
         playsInline
         preload="metadata"
-        poster="/motion-graphic-poster.jpg"
+        poster="/motion-graphic-poster.jpg?v=2"
         className="motion-video-player"
       >
-        <source src="/motion-graphic-promoter.mp4" type="video/mp4" />
+        <source src="/motion-graphic-promoter.mp4?v=2" type="video/mp4" />
         Trình duyệt của bạn không hỗ trợ thẻ video HTML5.
       </video>
     </div>
