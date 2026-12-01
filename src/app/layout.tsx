@@ -17,11 +17,11 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Việt Nam thiếu gì để giữ chân siêu sao quốc tế? | Báo chí Dữ liệu Đa phương tiện",
+  title: "Việt Nam thiếu gì để vượt qua 5 rào cản đón tour quốc tế? | Báo chí Dữ liệu Đa phương tiện",
   description:
-    "Khi khán giả Việt đã sẵn sàng chi tiền triệu lấp đầy những sân vận động 50.000 chỗ trong vài giờ, bài toán sức mua không còn là lý do giải thích cho sự vắng bóng của các siêu sao toàn cầu. Phân tích 3 tầng điểm nghẽn và lời giải từ Nghị quyết 80-NQ/TW.",
+    "Khi khán giả Việt đã sẵn sàng chi tiền triệu lấp đầy những sân vận động 50.000 chỗ trong vài giờ, bài toán sức mua không còn là lý do giải thích cho sự vắng bóng của các siêu sao toàn cầu. Phân tích 5 rào cản hệ thống và lời giải để Việt Nam lên bản đồ lưu diễn quốc tế.",
   keywords: [
-    "Việt Nam thiếu gì để giữ chân siêu sao quốc tế",
+    "5 rào cản đón tour quốc tế",
     "Công nghiệp biểu diễn Việt Nam",
     "World Tour Đông Nam Á",
     "Nghị quyết 80-NQ/TW",

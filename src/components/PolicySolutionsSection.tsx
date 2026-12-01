@@ -405,7 +405,7 @@ export function DataSourcesProvenance() {
             <input
               type="search"
               className="sources-search-input"
-              placeholder="Tìm số liệu: 810, ARPU, 944, BIGBANG, 122.000..."
+              placeholder="Tìm số liệu: 810, ARPU, 101, BIGBANG, 122.000..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
             />

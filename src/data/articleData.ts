@@ -242,16 +242,16 @@ export interface PressPolicySourceRow {
 export const ARTICLE_META = {
   category: "BÁO CHÍ DỮ LIỆU ĐA PHƯƠNG TIỆN • MULTIMEDIA DATA JOURNALISM",
   specialIssue: "CHUYÊN ĐỀ CÔNG NGHIỆP BIỂU DIỄN VIỆT NAM 2025–2026",
-  titleMain: "VIỆT NAM THIẾU GÌ",
-  titleAccent: "ĐỂ GIỮ CHÂN SIÊU SAO QUỐC TẾ?",
+  titleMain: "VIỆT NAM THIẾU GÌ ĐỂ VƯỢT QUA",
+  titleAccent: "5 RÀO CẢN ĐÓN TOUR QUỐC TẾ?",
   sapo:
-    "Khi khán giả Việt đã sẵn sàng chi tiền triệu lấp đầy những sân vận động 50.000 chỗ trong vài giờ, bài toán sức mua không còn là lý do để giải thích cho sự vắng bóng của các siêu sao toàn cầu. Đằng sau những sự kiện quốc tế quy mô lớn mang tính đơn lẻ giai đoạn 2025–2026 là những nút thắt về hạ tầng, chuỗi cung ứng và cơ chế vận hành đang khiến Việt\u00A0Nam hụt hơi trên đường đua công nghiệp biểu diễn so với các nước Đông\u00A0Nam\u00A0Á.",
+    "Khi khán giả Việt đã sẵn sàng chi tiền triệu lấp đầy những sân vận động 50.000 chỗ trong vài giờ, bài toán sức mua không còn là lý do để giải thích cho sự vắng bóng của các siêu sao toàn cầu. Đằng sau những sự kiện quốc tế quy mô lớn mang tính đơn lẻ giai đoạn 2025–2026 là 5 rào cản mang tính hệ thống về hạ tầng, chuỗi cung ứng, tài chính, giao thông và cơ chế vận hành đang khiến Việt\u00A0Nam hụt hơi trên đường đua công nghiệp biểu diễn Đông\u00A0Nam\u00A0Á.",
   publishDate: "Tháng 11/2026",
   author: "Nhóm 01",
   advisor: "ThS. Nguyễn Thanh Liêm",
   readTime: "8 phút",
   footageCredits:
-    "Nguồn tư liệu hình ảnh & đối chiếu: VTV Online, Đài Tiếng nói Việt Nam (VOV), Báo Tiền Phong, Báo Thanh Niên.",
+    "Nguồn tư liệu hình ảnh: VnExpress, Báo Dân trí, VTV Online, Báo Thanh Niên, Đài Tiếng nói Việt Nam (VOV).",
 };
 
 // [VỊ TRÍ 1] 3 CÚ MÁY FLYCAM TRONG HEADER VIDEO LOOP (6 GIÂY)
@@ -1291,61 +1291,42 @@ export const RMIT_PDF_SOURCES: RmitSourceRow[] = [
   },
 ];
 
-// BẢNG NGUỒN 2: BÁO CHÍ CHÍNH THỐNG, CHUYÊN GIA & CHÍNH SÁCH (ĐỐI KHỚP ĐÚNG BÀI MỚI)
+// BẢNG NGUỒN 2: BÁO CHÍ CHÍNH THỐNG, CHUYÊN GIA & CHÍNH SÁCH (ĐÃ DỌN SẠCH CÁC NGUỒN BỊ CẮT)
 export const PRESS_POLICY_SOURCES: PressPolicySourceRow[] = [
   {
     id: "press-1",
     category: "press",
-    categoryLabel: "Thị trường nội địa 2026",
+    categoryLabel: "Thị trường nội địa 2025–2026",
     factUsed:
-      "Trong 9 tháng đầu năm 2026, TP.HCM đã tiếp nhận, thẩm định và chấp thuận 1.064 hồ sơ hoạt động nghệ thuật biểu diễn, trong đó có 944 chương trình nghệ thuật, sân khấu.",
-    articleSource:
-      "Thống kê công bố tại Hội nghị tổng kết hoạt động văn nghệ TP.HCM (Tháng 10/2026).",
-    authorityOrExpert: "Sở Văn hóa và Thể thao TP.HCM.",
+      "Quy mô các chương trình nội địa nổi bật:\n• Anh Trai Vượt Ngàn Chông Gai 2026 (2 đêm tại TP.HCM): gần 100.000 khán giả.\n• Tổ Quốc Trong Tim 2026: hơn 40.000 khán giả tại sân khấu chính.\n• V Concert – Rạng Rỡ Việt Nam: khoảng 25.000 khán giả tại Hà Nội.",
+    articleSource: "VnExpress, Báo Dân trí, VTV Online (2025–2026).",
+    authorityOrExpert: "Ban tổ chức các chương trình & cơ quan báo chí chính thống.",
   },
   {
     id: "press-2",
-    category: "press",
-    categoryLabel: "Thị trường nội địa 2026",
-    factUsed:
-      "Quy mô các chương trình nội địa nổi bật:\n• Anh Trai Vượt Ngàn Chông Gai 2026 (2 đêm tại TP.HCM): gần 100.000 khán giả.\n• Tổ Quốc Trong Tim 2026: hơn 40.000 khán giả tại sân khấu chính.\n• V Concert – Rạng Rỡ Việt Nam: khoảng 25.000 khán giả tại Hà Nội.\n• Đại nhạc hội chào mừng Ngày Văn hóa Việt Nam 24/11 tại Hà Nội: quy mô dự kiến 60.000 người.",
-    articleSource: "VTV Online, Báo Nhân Dân, VietnamPlus, Đại biểu Nhân dân (2025–2026).",
-    authorityOrExpert: "Ban tổ chức các chương trình & Bộ VHTTDL.",
-  },
-  {
-    id: "press-3",
     category: "international",
     categoryLabel: "Sự kiện quốc tế 2025–2026",
     factUsed:
       "Các sự kiện âm nhạc quốc tế quy mô lớn tại Việt Nam:\n• 8Wonder: Moments of Wonder (23/8/2025, Hà Nội): hơn 50.000 khán giả (J Balvin, Tlinh...).\n• G-DRAGON 2025 WORLD TOUR [Übermensch] in Hanoi (8–9/11/2025, Vinhomes Ocean Park 3): gần 100.000 khán giả trong 2 đêm.\n• BIGBANG kỷ niệm 20 năm tại SVĐ Mỹ Đình (tháng 10/2026): khoảng 90.000 lượt khán giả.",
     articleSource:
-      "Báo Thanh Niên, Đài Tiếng nói Việt Nam (VOV), Báo Tiền Phong (2025–2026).",
+      "Báo Thanh Niên, Đài Tiếng nói Việt Nam (VOV), Báo Dân trí (2025–2026).",
     authorityOrExpert: "Đơn vị tổ chức (Vingroup, VPBank, AEG Presents Asia) & cơ quan báo chí.",
   },
   {
-    id: "press-4",
-    category: "international",
-    categoryLabel: "Sự kiện quốc tế 2025–2026",
-    factUsed:
-      "Sức bật du lịch từ 2 đêm diễn BIGBANG tại Hà Nội (tháng 10/2026): du lịch Hà Nội đón khoảng 220.000 lượt khách (gồm gần 68.000 khách quốc tế), mang về tổng thu ước tính 750 tỷ đồng.",
-    articleSource: "VTV, VnExpress dẫn số liệu thống kê chính thức (Tháng 10/2026).",
-    authorityOrExpert: "Sở Du lịch Hà Nội.",
-  },
-  {
-    id: "press-5",
+    id: "press-3",
     category: "press",
     categoryLabel: "Chuyên gia & Hạ tầng",
     factUsed:
-      "Nhận diện điểm nghẽn hạ tầng và dữ liệu:\n• Ca sĩ Tùng Dương: thiếu sân vận động có mái che phù hợp, chỉ cần một cơn mưa bất chợt cũng đủ khiến nhà sản xuất phải đập đi làm lại toàn bộ phương án sân khấu.\n• Đạo diễn Việt Tú & đạo diễn Phạm Hoàng Nam: thiếu hệ thống thống kê chính thức, minh bạch về doanh thu vé, tỷ lệ lấp đầy và tác động kinh tế.\n• Thực trạng ùn tắc giao thông quanh SVĐ Mỹ Đình hơn 1 giờ sau đêm diễn BIGBANG (25/10/2026).",
-    articleSource: "Znews, Báo Nhân Dân, Báo Tiền Phong (Tháng 10/2026).",
+      "Nhận diện điểm nghẽn hạ tầng và dữ liệu:\n• Ca sĩ Tùng Dương: thiếu sân vận động có mái che phù hợp, chỉ cần một cơn mưa bất chợt cũng đủ khiến nhà sản xuất phải đập đi làm lại toàn bộ phương án sân khấu.\n• Đạo diễn Việt Tú & đạo diễn Phạm Hoàng Nam: thiếu hệ thống thống kê chính thức, minh bạch về doanh thu vé, tỷ lệ lấp đầy và tác động kinh tế.",
+    articleSource: "Znews, Báo Nhân Dân (Tháng 10/2026).",
     authorityOrExpert: "Ca sĩ Tùng Dương, Đạo diễn Việt Tú, Đạo diễn Phạm Hoàng Nam.",
   },
   {
-    id: "press-6",
+    id: "press-4",
     category: "policy",
     categoryLabel: "Nghị quyết 80-NQ/TW & 3 Giải pháp",
     factUsed:
-      "Nghị quyết số 80-NQ/TW của Bộ Chính trị về phát triển văn hóa Việt Nam (ban hành ngày 07/01/2026):\n• Mục tiêu đến năm 2030: công nghiệp văn hóa đóng góp 7% GDP và xây dựng 5 thương hiệu liên hoan nghệ thuật, lễ hội văn hóa quốc tế.\n• 3 nhóm giải pháp thực thi: (1) Đầu tư tổ hợp biểu diễn đạt chuẩn qua PPP gắn quy hoạch giao thông đô thị (Metro, xe buýt); (2) Ưu đãi đất đai, miễn giảm thuế TNDN, lập quỹ đầu tư văn hóa & nội địa hóa chuỗi cung ứng; (3) Chuyển mạnh từ “tiền kiểm sang hậu kiểm”, cơ chế “một cửa” liên thông và Nền tảng Bản đồ số Văn hóa Việt Nam (công bố tháng 11/2026).",
+      "Nghị quyết số 80-NQ/TW của Bộ Chính trị về phát triển văn hóa Việt Nam (ban hành ngày 07/01/2026):\n• Mục tiêu đến năm 2030: công nghiệp văn hóa đóng góp 7% GDP và xây dựng 5 thương hiệu liên hoan nghệ thuật, lễ hội văn hóa quốc tế.\n• 3 nhóm giải pháp thực thi: (1) Đầu tư tổ hợp biểu diễn đạt chuẩn qua mô hình hợp tác công – tư PPP (17,8% sự kiện năm 2025) gắn quy hoạch giao thông đô thị (Metro, xe buýt); (2) Ưu đãi đất đai, miễn giảm thuế TNDN, lập quỹ đầu tư văn hóa & nội địa hóa chuỗi cung ứng; (3) Chuyển mạnh từ “tiền kiểm sang hậu kiểm”, cơ chế “một cửa” liên thông và Nền tảng Bản đồ số Văn hóa Việt Nam (công bố tháng 11/2026).",
     articleSource:
       "Nghị quyết số 80-NQ/TW của Bộ Chính trị (07/01/2026) & Báo Nhân Dân, Đại biểu Nhân dân.",
     authorityOrExpert: "Bộ Chính trị, Quốc hội & Bộ Văn hóa, Thể thao và Du lịch.",

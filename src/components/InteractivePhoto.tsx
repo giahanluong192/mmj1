@@ -10,47 +10,120 @@ export interface ArticlePhotoItem {
 }
 
 export const ARTICLE_PHOTOS: ArticlePhotoItem[] = [
+  // Cụm 1 (Nội địa — 3 ảnh)
   {
     id: "photo-0",
-    src: "/photo-v-concert-vtv.jpg",
-    alt: "Khán giả tại V Concert – Rạng rỡ Việt Nam đón khoảng 25.000 người ở Hà Nội",
+    src: "/concert-atvngc-dem-2-tphcm.jpg",
+    alt: "Hai đêm diễn Anh Trai Vượt Ngàn Chông Gai 2026 tại TP.HCM thu hút gần 100.000 khán giả",
     caption: (
       <>
-        <em>V Concert – Rạng rỡ Việt&nbsp;Nam</em> đã đón khoảng 25.000 khán giả tại Hà&nbsp;Nội, sự trưởng thành về tâm lý sẵn sàng chi trả của công chúng nội địa là bệ phóng lớn nhất của thị trường biểu diễn Việt&nbsp;Nam giai đoạn 2024–2026. (Ảnh: VTV Online)
+        Hai đêm diễn <em>Anh Trai Vượt Ngàn Chông Gai 2026</em> tại TP.HCM thu hút gần 100.000 khán giả, minh chứng cho sức mua và khả năng lấp đầy không gian biểu diễn quy mô lớn của công chúng nội địa. (Ảnh: VnExpress)
       </>
     ),
   },
   {
     id: "photo-1",
-    src: "/photo-gdragon-ocean-park-3.jpg",
-    alt: "Hai đêm diễn G-DRAGON 2025 WORLD TOUR [Übermensch] in Hanoi tại Vinhomes Ocean Park 3",
+    src: "/concert-to-quoc-trong-tim.jpg",
+    alt: "Chương trình Tổ Quốc Trong Tim 2026 quy tụ hơn 40.000 khán giả tại sân khấu chính",
     caption: (
       <>
-        Gần 100.000 khán giả đã đến xem hai đêm diễn <em>G-DRAGON 2025 WORLD TOUR [Übermensch] in Hanoi</em> tại Vinhomes Ocean Park 3 vào ngày 8 và 9/11/2025. Những siêu sự kiện chứng minh sức hút của thị trường Việt&nbsp;Nam, nhưng vẫn chỉ là những điểm sáng đơn lẻ giữa bức tranh tổng thể. (Ảnh: Tiếng nói Việt&nbsp;Nam)
+        Chuỗi chương trình chủ đề tự hào dân tộc như <em>Tổ Quốc Trong Tim 2026</em> quy tụ hơn 40.000 khán giả tại sân khấu chính, khẳng định đà tăng trưởng mạnh mẽ của thị trường concert trong nước. (Ảnh: Báo Dân trí)
       </>
     ),
   },
   {
     id: "photo-2",
-    src: "/photo-mydinh-traffic-bigbang.jpg",
-    alt: "Giao thông quanh sân vận động Quốc gia Mỹ Đình tắc nghẽn hơn một giờ đồng hồ sau đêm diễn BIGBANG",
+    src: "/photo-v-concert-vtv.jpg",
+    alt: "Khán giả tại V Concert – Rạng rỡ Việt Nam đón khoảng 25.000 người ở Hà Nội",
     caption: (
       <>
-        Giao thông quanh sân vận động Quốc gia Mỹ&nbsp;Đình tắc nghẽn hơn một giờ đồng hồ sau đêm diễn thứ hai đón hơn 40.000 khán giả của BIGBANG (25/10/2026). Hạ tầng kết nối chưa theo kịp quy mô đại nhạc hội là một trong những điểm nghẽn lớn với các đơn vị tổ chức quốc tế. (Ảnh: Báo Tiền Phong)
+        <em>V Concert – Rạng rỡ Việt&nbsp;Nam</em> đã đón khoảng 25.000 khán giả tại Hà&nbsp;Nội; sự trưởng thành về tâm lý sẵn sàng chi trả của công chúng nội địa là bệ phóng lớn nhất giai đoạn 2024–2026. (Ảnh: VTV Online)
       </>
     ),
   },
+  // Cụm 2 (Quốc tế — 3 ảnh)
   {
     id: "photo-3",
     src: "/photo-8wonder-jbalvin-tlinh.jpg",
     alt: "Siêu sao J Balvin và rapper Tlinh biểu diễn chung tại đại nhạc hội 8Wonder: Moments of Wonder ở Hà Nội",
     caption: (
       <>
-        Tối 23/8/2025, siêu sao J Balvin (Colombia) và rapper Tlinh (Việt&nbsp;Nam) biểu diễn chung tại đại nhạc hội <em>8Wonder: Moments of Wonder</em> trước hơn 50.000 khán giả ở Hà&nbsp;Nội. Sự kết hợp giữa nội lực sản xuất trong nước và chính sách tiến bộ sẽ là chìa khóa đưa Việt&nbsp;Nam trở thành điểm hẹn mới của nền công nghiệp biểu diễn châu&nbsp;Á. (Ảnh: Báo Thanh niên)
+        Tối 23/8/2025, siêu sao J Balvin (Colombia) và rapper Tlinh (Việt&nbsp;Nam) biểu diễn chung tại đại nhạc hội <em>8Wonder: Moments of Wonder</em> trước hơn 50.000 khán giả ở Hà&nbsp;Nội. (Ảnh: Báo Thanh niên)
+      </>
+    ),
+  },
+  {
+    id: "photo-4",
+    src: "/photo-gdragon-ocean-park-3.jpg",
+    alt: "Hai đêm diễn G-DRAGON 2025 WORLD TOUR [Übermensch] in Hanoi tại Vinhomes Ocean Park 3",
+    caption: (
+      <>
+        Gần 100.000 khán giả đã đến xem hai đêm diễn <em>G-DRAGON 2025 WORLD TOUR [Übermensch] in Hanoi</em> tại Vinhomes Ocean Park 3 vào ngày 8 và 9/11/2025. (Ảnh: Tiếng nói Việt&nbsp;Nam)
+      </>
+    ),
+  },
+  {
+    id: "photo-5",
+    src: "/concert-bigbang-world-tour-hanoi.jpg",
+    alt: "Hai đêm lưu diễn kỷ niệm 20 năm của BIGBANG tại sân vận động Quốc gia Mỹ Đình",
+    caption: (
+      <>
+        Hai đêm lưu diễn kỷ niệm 20 năm của BIGBANG tại sân vận động Quốc gia Mỹ&nbsp;Đình (tháng 10/2026) thu hút khoảng 90.000 lượt khán giả — những điểm sáng quốc tế nổi bật nhưng vẫn mang tính đơn lẻ giữa bức tranh tổng thể. (Ảnh: Báo Dân trí)
       </>
     ),
   },
 ];
+
+export function PhotoClusterGrid({
+  kicker,
+  title,
+  indices,
+  onOpenModal,
+}: {
+  kicker: string;
+  title: string;
+  indices: number[];
+  onOpenModal: (index: number) => void;
+}) {
+  return (
+    <section className="photo-cluster-section" aria-label={title}>
+      <div className="photo-cluster-header">
+        <span className="pos-badge">{kicker}</span>
+        <h3 className="photo-cluster-title">{title}</h3>
+      </div>
+
+      <div className="photo-cluster-grid">
+        {indices.map((photoIdx) => {
+          const item = ARTICLE_PHOTOS[photoIdx];
+          if (!item) return null;
+          return (
+            <figure key={item.id} className="photo-cluster-card">
+              <button
+                type="button"
+                className="photo-cluster-img-btn"
+                onClick={() => onOpenModal(photoIdx)}
+                title="Nhấp để phóng to ảnh"
+              >
+                <img
+                  src={item.src}
+                  alt={item.alt}
+                  className="photo-cluster-img"
+                  loading="lazy"
+                />
+                <span className="photo-cluster-zoom-hint" aria-hidden="true">
+                  ⤢ Phóng to
+                </span>
+              </button>
+              <figcaption className="photo-cluster-caption">
+                {item.caption}
+              </figcaption>
+            </figure>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
 
 interface InteractiveArticlePhotoProps {
   src: string;
