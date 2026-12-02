@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { ARTICLE_META, KEY_METRICS } from "@/data/articleData";
+import { ARTICLE_META } from "@/data/articleData";
 import ArticleAudioPlayer from "@/components/ArticleAudioPlayer";
 
 export default function HeroConcertLoop() {
@@ -62,23 +62,6 @@ export default function HeroConcertLoop() {
 
           {/* AI Voice Article Audio Player Bar */}
           <ArticleAudioPlayer />
-        </div>
-      </section>
-
-      {/* 4 Key Data Metrics Strip */}
-      <section className="key-metrics-strip" aria-label="Các chỉ số định lượng nổi bật">
-        <div className="metrics-cards-grid">
-          {KEY_METRICS.map((m) => (
-            <article key={m.id} className={`kpi-neon-card accent-${m.accent}`}>
-              <div className="kpi-value-row">
-                <span className="kpi-big-number">{m.value}</span>
-                <span className="kpi-unit">{m.unit}</span>
-              </div>
-              <h2 className="kpi-label">{m.label}</h2>
-              <p className="kpi-detail">{m.detail}</p>
-              <span className="kpi-source">{m.source}</span>
-            </article>
-          ))}
         </div>
       </section>
     </>

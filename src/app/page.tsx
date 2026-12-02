@@ -3,7 +3,6 @@
 import { useState, useEffect } from "react";
 import HeroConcertLoop from "@/components/HeroConcertLoop";
 import {
-  ArtistOriginGroupedChart,
   SeaRegionalComparisonCards,
   SeaArpuHorizontalChart,
   MotionGraphic90sPlayer,
@@ -162,14 +161,7 @@ export default function Home() {
           <p className="body-p">
             Thế nhưng, nếu gạt đi ánh hào quang của một vài sự kiện nổi bật để nhìn vào cấu trúc toàn thị trường, một nghịch lý rõ nét lập tức lộ diện. Thống kê của Đại học RMIT cho thấy: ở phân khúc đại nhạc hội từ 10.000 đến 40.000 khán giả năm 2025, trong khi nghệ sĩ nội địa tổ chức tới <strong>101 sự kiện độc lập</strong>, thì nghệ sĩ quốc tế chỉ vỏn vẹn <strong>4 sự kiện</strong>. Ở phân khúc trên 40.000 khán giả, trong khi các chương trình nội địa có <strong>16 sự kiện</strong> thì nghệ sĩ quốc tế chỉ có <strong>3 sự kiện độc lập và 1 sự kiện kết&nbsp;hợp</strong>.
           </p>
-        </div>
 
-        {/* [BIỂU ĐỒ 1 CỦA WEB] TƯƠNG QUAN NGUỒN GỐC NGHỆ SĨ & QUY MÔ KHÁN GIẢ */}
-        <div className="wide-viz-column">
-          <ArtistOriginGroupedChart />
-        </div>
-
-        <div className="prose-column">
           <p className="body-p">
             Sự khan hiếm này cho thấy Việt&nbsp;Nam vẫn chưa bước vào dòng chảy thường xuyên của các chuyến lưu diễn toàn cầu, nhất là khi đặt cạnh cuộc đua quyết liệt trong khu vực. Nhằm giành quyền đăng cai các tour diễn lớn, nhiều quốc gia Đông&nbsp;Nam&nbsp;Á đã chủ động đầu tư mạnh về cơ chế lẫn ngân sách: Thái&nbsp;Lan triển khai chiến lược <em>IGNITE Thailand</em> và thành lập Học viện Lễ hội để đón hàng loạt tên tuổi quốc tế; Indonesia lập Quỹ Du lịch 86 triệu USD hỗ trợ thu hút nghệ sĩ nước ngoài; Malaysia hướng tới mục tiêu 450 sự kiện âm nhạc; còn Singapore củng cố vị thế trung tâm với 4 đêm diễn độc quyền châu&nbsp;Á của Lady Gaga, bán ra 193.000 vé và đóng góp ước tính 100–150 triệu USD cho ngành du&nbsp;lịch.
           </p>
