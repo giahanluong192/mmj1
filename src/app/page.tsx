@@ -362,7 +362,7 @@ export default function Home() {
                 style={{ height: "42px", width: "auto", objectFit: "contain" }}
               />
             </div>
-            <h3>VIỆT NAM THIẾU GÌ ĐỂ VƯỢT QUA 5 RÀO CẢN ĐÓN TOUR QUỐC TẾ?</h3>
+            <h3>VIỆT NAM THIẾU GÌ ĐỂ GIỮ CHÂN SIÊU SAO QUỐC TẾ?</h3>
             <p>
               Tác phẩm Báo chí Dữ liệu Đa phương tiện (Multimedia Data Journalism)
               <br />

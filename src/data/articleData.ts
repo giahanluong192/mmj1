@@ -242,8 +242,8 @@ export interface PressPolicySourceRow {
 export const ARTICLE_META = {
   category: "BÁO CHÍ DỮ LIỆU ĐA PHƯƠNG TIỆN • MULTIMEDIA DATA JOURNALISM",
   specialIssue: "CHUYÊN ĐỀ CÔNG NGHIỆP BIỂU DIỄN VIỆT NAM 2025–2026",
-  titleMain: "VIỆT NAM THIẾU GÌ ĐỂ VƯỢT QUA",
-  titleAccent: "5 RÀO CẢN ĐÓN TOUR QUỐC TẾ?",
+  titleMain: "VIỆT NAM THIẾU GÌ",
+  titleAccent: "ĐỂ GIỮ CHÂN SIÊU SAO QUỐC TẾ?",
   sapo:
     "Khi khán giả Việt đã sẵn sàng chi tiền triệu lấp đầy những sân vận động 50.000 chỗ trong vài giờ, bài toán sức mua không còn là lý do để giải thích cho sự vắng bóng của các siêu sao toàn cầu. Đằng sau những sự kiện quốc tế quy mô lớn mang tính đơn lẻ giai đoạn 2025–2026 là 5 rào cản mang tính hệ thống về hạ tầng, chuỗi cung ứng, tài chính, giao thông và cơ chế vận hành đang khiến Việt\u00A0Nam hụt hơi trên đường đua công nghiệp biểu diễn Đông\u00A0Nam\u00A0Á.",
   publishDate: "Tháng 11/2026",
