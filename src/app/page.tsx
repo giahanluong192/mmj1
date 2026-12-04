@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import HeroConcertLoop from "@/components/HeroConcertLoop";
+import { VoxpopWaveformBox } from "@/components/DomesticChartsSection";
 import {
   SeaRegionalComparisonCards,
   SeaArpuHorizontalChart,
@@ -140,6 +141,11 @@ export default function Home() {
             indices={[0, 1, 2]}
             onOpenModal={setActivePhotoIndex}
           />
+        </div>
+
+        {/* KHỐI PHỎNG VẤN KHÁN GIẢ (VOXPOP: HOÀNG YẾN & NGỌC THUẤN) */}
+        <div className="wide-viz-column">
+          <VoxpopWaveformBox />
         </div>
 
         <div className="prose-column">

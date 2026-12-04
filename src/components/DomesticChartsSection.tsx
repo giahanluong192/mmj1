@@ -481,9 +481,6 @@ export function VoxpopWaveformBox() {
     <section className="viz-card voxpop-card" id="vi-tri-4" aria-label="Tiếng nói từ khán đài">
       <div className="viz-header">
         <div>
-          <span className="pos-badge">
-            TIẾNG NÓI TỪ KHÁN ĐÀI
-          </span>
           <h3 className="viz-title">
             “Tổng chi phí chuyến đi xem concert vừa rồi của bạn là bao nhiêu — và điều gì khiến
             <br />
